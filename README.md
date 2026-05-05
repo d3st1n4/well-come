@@ -1,6 +1,6 @@
 # _well, come!_
 
-This directory contains the core backend code for managing the following functionality for my CSCI1952B Final Project, _well, come!_:
+This directory contains the basic backend code for managing the following functionality for my CSCI1952B Final Project, _well, come!_:
 
 - User profiles (`username`, `name`, `email`, `phone_number`, `password`)
 - Location data tracked solely by user-entered `zipcode` (not automatic device location)
